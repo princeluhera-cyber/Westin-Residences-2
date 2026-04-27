@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Westin Residences — Gurugram | India's First Westin Branded Residences</title>
+  <meta name="description" content="India's First & Largest Westin Branded Residences in Gurugram. Ultra-luxury 3 & 4 BHK apartments starting ₹5.2 Cr. RERA Registered. Smart Homes. Rooftop Amenities."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --gold: #d4af37;
+      --gold-dark: #b8941f;
+      --gold-light: #f0d060;
+      --bg: #06080d;
+      --bg2: #0d0f18;
+      --text: #ddd5c4;
+      --text-muted: rgba(221,213,196,0.45);
+      --text-dim: rgba(221,213,196,0.25);
+      --border: rgba(212,175,55,0.15);
+      --border-subtle: rgba(255,255,255,0.06);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1rem 2.5rem;
+      background: rgba(6,8,13,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 0.5px solid var(--border);
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      color: var(--gold);
+      letter-spacing: 0.15em;
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a {
+      font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--text-muted); text-decoration: none; transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+      color: var(--bg); border: none; padding: 9px 22px;
+      font-family: 'Jost', sans-serif; font-size: 11px; font-weight: 500;
+      letter-spacing: 0.12em; text-transform: uppercase; border-radius: 2px;
+      cursor: pointer; transition: opacity 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.85; }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      nav { padding: 1rem 1.2rem; }
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      background: var(--bg);
+      position: relative;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 7rem 1.5rem 4rem;
+      overflow: hidden;
+    }
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(212,175,55,0.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212,175,55,0.055) 1px, transparent 1px);
+      background-size: 50px 50px;
+      transform: perspective(800px) rotateX(28deg);
+      transform-origin: center bottom;
+      pointer-events: none;
+    }
+    .hero-glow {
+      position: absolute; width: 400px; height: 400px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(212,175,55,0.13) 0%, transparent 70%);
+      top: 8%; left: 22%; pointer-events: none;
+    }
+    .hero-glow2 {
+      position: absolute; width: 220px; height: 220px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(80,120,200,0.1) 0%, transparent 70%);
+      bottom: 22%; right: 6%; pointer-events: none;
+    }
+
+    .w-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: rgba(212,175,55,0.1);
+      border: 0.5px solid rgba(212,175,55,0.35);
+      color: var(--gold);
+      font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+      padding: 7px 20px; border-radius: 2px;
+      margin-bottom: 1.5rem; position: relative; z-index: 2;
+    }
+    .w-dot-badge { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-weight: 700; line-height: 0.95;
+      text-align: center; position: relative; z-index: 2;
+      color: #f5edd8; letter-spacing: 0.02em; margin-bottom: 0.4rem;
+    }
+    .hero h1 em {
+      font-style: italic;
+      background: linear-gradient(135deg, #f5edd8 0%, var(--gold) 50%, #f5edd8 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-location {
+      font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase;
+      color: rgba(212,175,55,0.55); text-align: center;
+      position: relative; z-index: 2; margin-bottom: 1rem;
+    }
+    .hero-desc {
+      font-size: 15px; color: var(--text-muted); text-align: center;
+      max-width: 460px; line-height: 1.8; position: relative; z-index: 2;
+      margin-bottom: 2.2rem; font-weight: 300;
+    }
+    .hero-cta {
+      display: flex; gap: 14px; position: relative; z-index: 2;
+      flex-wrap: wrap; justify-content: center; margin-bottom: 3rem;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-dark), var(--gold), var(--gold-dark));
+      color: var(--bg); border: none; padding: 14px 36px;
+      font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 500;
+      letter-spacing: 0.14em; text-transform: uppercase; border-radius: 2px;
+      cursor: pointer; transition: opacity 0.2s, transform 0.2s;
+    }
+    .btn-gold:hover { opacity: 0.85; transform: translateY(-2px); }
+    .btn-ghost {
+      background: transparent; color: var(--gold);
+      border: 0.5px solid rgba(212,175,55,0.45);
+      padding: 14px 36px; font-family: 'Jost', sans-serif;
+      font-size: 12px; font-weight: 400; letter-spacing: 0.14em;
+      text-transform: uppercase; border-radius: 2px;
+      cursor: pointer; transition: background 0.2s;
+    }
+    .btn-ghost:hover { background: rgba(212,175,55,0.07); }
+
+    /* Building SVG */
+    .bldg-wrap {
+      width: 100%; max-width: 580px; margin: 0 auto;
+      position: relative; z-index: 2;
+    }
+    @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    .bldg-wrap svg { animation: floatY 5s ease-in-out infinite; }
+
+    /* Stats */
+    .stats-bar {
+      display: flex;
+      background: rgba(255,255,255,0.025);
+      border: 0.5px solid var(--border);
+      border-radius: 2px; overflow: hidden;
+      width: 100%; max-width: 540px;
+      position: relative; z-index: 2;
+    }
+    .stat { flex: 1; padding: 1.1rem 0.5rem; text-align: center; border-right: 0.5px solid rgba(212,175,55,0.1); }
+    .stat:last-child { border-right: none; }
+    .stat-n { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: var(--gold); font-weight: 600; line-height: 1; }
+    .stat-l { font-size: 9px; color: var(--text-dim); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 4px; }
+
+    /* ===== USP RIBBON ===== */
+    .usp-ribbon {
+      display: flex; overflow-x: auto;
+      background: rgba(212,175,55,0.05);
+      border-top: 0.5px solid var(--border);
+      border-bottom: 0.5px solid var(--border);
+      scrollbar-width: none;
+    }
+    .usp-ribbon::-webkit-scrollbar { display: none; }
+    .usp-item {
+      flex: 0 0 auto; display: flex; align-items: center; gap: 9px;
+      padding: 11px 22px; border-right: 0.5px solid rgba(212,175,55,0.1); white-space: nowrap;
+    }
+    .usp-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+    .usp-text { font-size: 11px; color: var(--text-muted); letter-spacing: 0.06em; }
+
+    /* ===== SECTIONS ===== */
+    section { padding: 5rem 2rem; }
+    .sec-eyebrow { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
+    .sec-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3vw, 2.6rem); color: #f5edd8; font-weight: 600; margin-bottom: 0.4rem; line-height: 1.1; }
+    .sec-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 2.2rem; font-weight: 300; }
+    .container { max-width: 1000px; margin: 0 auto; }
+    .divider { height: 0.5px; background: var(--border-subtle); }
+
+    /* ===== FEATURES ===== */
+    .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .feat-card {
+      background: rgba(255,255,255,0.02); border: 0.5px solid rgba(255,255,255,0.07);
+      border-radius: 2px; padding: 1.6rem 1.2rem;
+      position: relative; overflow: hidden;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+    .feat-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0; transition: opacity 0.3s;
+    }
+    .feat-card:hover { transform: translateY(-5px); border-color: rgba(212,175,55,0.25); }
+    .feat-card:hover::after { opacity: 1; }
+    .feat-icon { font-size: 24px; margin-bottom: 14px; }
+    .feat-title { font-size: 14px; font-weight: 500; color: #f5edd8; margin-bottom: 6px; }
+    .feat-desc { font-size: 12px; color: var(--text-muted); line-height: 1.6; font-weight: 300; }
+
+    /* ===== FLOOR PLANS ===== */
+    .plan-tabs { display: flex; border: 0.5px solid var(--border); border-radius: 2px; overflow: hidden; width: fit-content; margin-bottom: 1.5rem; }
+    .ptab {
+      padding: 10px 28px; font-size: 11px; letter-spacing: 0.12em;
+      text-transform: uppercase; cursor: pointer; border: none;
+      background: transparent; color: var(--text-muted);
+      font-family: 'Jost', sans-serif; transition: all 0.2s;
+      border-right: 0.5px solid var(--border);
+    }
+    .ptab:last-child { border-right: none; }
+    .ptab.active { background: rgba(212,175,55,0.12); color: var(--gold); }
+    .plan-box { background: rgba(255,255,255,0.02); border: 0.5px solid var(--border); border-radius: 2px; padding: 1.6rem; }
+    .plan-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 1.4rem; }
+    .pm { background: rgba(255,255,255,0.025); border-radius: 2px; padding: 1rem 1.2rem; }
+    .pm-l { font-size: 9px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.12em; }
+    .pm-v { font-size: 16px; font-weight: 500; color: #f5edd8; margin-top: 5px; }
+
+    /* ===== AMENITIES ===== */
+    .amen-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+    .amen-item {
+      display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+      background: rgba(255,255,255,0.02); border: 0.5px solid var(--border-subtle);
+      border-radius: 2px;
+    }
+    .amen-line { width: 18px; height: 0.5px; background: var(--gold); flex-shrink: 0; }
+    .amen-name { font-size: 13px; color: rgba(221,213,196,0.65); font-weight: 300; }
+
+    /* ===== LOCATION ===== */
+    .loc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    .loc-card {
+      background: rgba(255,255,255,0.02); border: 0.5px solid var(--border-subtle);
+      border-radius: 2px; padding: 1.2rem; display: flex; flex-direction: column; gap: 4px;
+    }
+    .loc-label { font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; }
+    .loc-val { font-size: 14px; color: #f5edd8; font-weight: 400; }
+
+    /* ===== ENQUIRY ===== */
+    .enq-section {
+      background: linear-gradient(160deg, rgba(212,175,55,0.05) 0%, rgba(30,20,60,0.25) 100%);
+      border-top: 0.5px solid var(--border);
+      padding: 5rem 2rem;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 1.6rem; }
+    @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } .ff.full { grid-column: span 1; } }
+    .ff { grid-column: span 1; }
+    .ff.full { grid-column: span 2; }
+    .ff label { font-size: 10px; color: var(--text-dim); letter-spacing: 0.12em; text-transform: uppercase; display: block; margin-bottom: 7px; }
+    .ff input, .ff select, .ff textarea {
+      width: 100%; background: rgba(255,255,255,0.035);
+      border: 0.5px solid rgba(212,175,55,0.2); border-radius: 2px;
+      padding: 12px 14px; font-size: 13px; color: var(--text);
+      font-family: 'Jost', sans-serif; font-weight: 300;
+      outline: none; transition: border-color 0.2s;
+    }
+    .ff input:focus, .ff select:focus, .ff textarea:focus { border-color: rgba(212,175,55,0.55); }
+    .ff select option { background: #0d0f18; }
+    .ff textarea { resize: vertical; min-height: 80px; }
+    .sub-btn {
+      margin-top: 1.4rem; width: 100%;
+      background: linear-gradient(135deg, var(--gold-dark), var(--gold), #c9a227);
+      color: var(--bg); border: none; padding: 16px;
+      font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 500;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      border-radius: 2px; cursor: pointer; transition: opacity 0.2s;
+    }
+    .sub-btn:hover { opacity: 0.85; }
+    .disclaimer { font-size: 10px; color: var(--text-dim); margin-top: 1.2rem; line-height: 1.7; text-align: center; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center; padding: 2rem 1.5rem;
+      border-top: 0.5px solid rgba(212,175,55,0.1);
+      background: #040508;
+    }
+    .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--gold); letter-spacing: 0.18em; margin-bottom: 6px; }
+    .footer-rera { font-size: 10px; color: var(--text-dim); letter-spacing: 0.05em; line-height: 1.8; }
+
+    /* ===== SCROLL REVEAL ===== */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">WESTIN RESIDENCES</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#plans">Floor Plans</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('enquiry').scrollIntoView({behavior:'smooth'})">Enquire Now</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+
+    <div class="w-badge"><div class="w-dot-badge"></div>India's First &amp; Largest · Westin Branded Residences</div>
+    <div class="hero-location">Gurugram, Haryana</div>
+    <h1>Westin<br><em>Residences</em></h1>
+    <p class="hero-desc">Where the world's most celebrated hospitality brand meets ultra-luxury living. An address that redefines Gurugram's skyline — forever.</p>
+
+    <div class="hero-cta">
+      <button class="btn-gold" onclick="document.getElementById('enquiry').scrollIntoView({behavior:'smooth'})">Download Brochure</button>
+      <button class="btn-ghost" onclick="document.getElementById('enquiry').scrollIntoView({behavior:'smooth'})">Schedule a Visit</button>
+    </div>
+
+    <!-- BUILDING ILLUSTRATION -->
+    <div class="bldg-wrap">
+      <svg viewBox="0 0 580 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+        <defs>
+          <linearGradient id="wgold" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#7a5e10"/>
+            <stop offset="40%" stop-color="#d4af37"/>
+            <stop offset="60%" stop-color="#f0d060"/>
+            <stop offset="100%" stop-color="#7a5e10"/>
+          </linearGradient>
+          <linearGradient id="wbld" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1e2035"/>
+            <stop offset="100%" stop-color="#0a0c18"/>
+          </linearGradient>
+          <linearGradient id="wglass" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#4a6890" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#182848" stop-opacity="0.15"/>
+          </linearGradient>
+        </defs>
+        <!-- Ground shadow -->
+        <ellipse cx="290" cy="252" rx="260" ry="12" fill="rgba(212,175,55,0.06)"/>
+        <!-- Left tower -->
+        <rect x="55" y="75" width="100" height="175" rx="1" fill="url(#wbld)" stroke="rgba(212,175,55,0.22)" stroke-width="0.5"/>
+        <rect x="56" y="76" width="98" height="173" rx="1" fill="url(#wglass)"/>
+        <rect x="61" y="86" width="13" height="10" rx="1" fill="rgba(212,175,55,0.22)"/>
+        <rect x="80" y="86" width="13" height="10" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="99" y="86" width="13" height="10" rx="1" fill="rgba(212,175,55,0.28)"/>
+        <rect x="118" y="86" width="13" height="10" rx="1" fill="rgba(180,200,240,0.15)"/>
+        <rect x="61" y="102" width="13" height="10" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="80" y="102" width="13" height="10" rx="1" fill="rgba(212,175,55,0.3)"/>
+        <rect x="99" y="102" width="13" height="10" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="118" y="102" width="13" height="10" rx="1" fill="rgba(212,175,55,0.2)"/>
+        <rect x="61" y="118" width="13" height="10" rx="1" fill="rgba(212,175,55,0.25)"/>
+        <rect x="80" y="118" width="13" height="10" rx="1" fill="rgba(180,200,240,0.15)"/>
+        <rect x="99" y="118" width="13" height="10" rx="1" fill="rgba(180,200,240,0.22)"/>
+        <rect x="118" y="118" width="13" height="10" rx="1" fill="rgba(212,175,55,0.18)"/>
+        <rect x="61" y="134" width="13" height="10" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="80" y="134" width="13" height="10" rx="1" fill="rgba(212,175,55,0.22)"/>
+        <rect x="99" y="134" width="13" height="10" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="118" y="134" width="13" height="10" rx="1" fill="rgba(212,175,55,0.3)"/>
+        <rect x="61" y="150" width="13" height="10" rx="1" fill="rgba(212,175,55,0.2)"/>
+        <rect x="80" y="150" width="13" height="10" rx="1" fill="rgba(180,200,240,0.25)"/>
+        <rect x="99" y="150" width="13" height="10" rx="1" fill="rgba(212,175,55,0.18)"/>
+        <rect x="118" y="150" width="13" height="10" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="61" y="166" width="13" height="10" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="80" y="166" width="13" height="10" rx="1" fill="rgba(212,175,55,0.28)"/>
+        <rect x="99" y="166" width="13" height="10" rx="1" fill="rgba(180,200,240,0.15)"/>
+        <rect x="118" y="166" width="13" height="10" rx="1" fill="rgba(212,175,55,0.22)"/>
+        <rect x="55" y="70" width="100" height="7" rx="1" fill="url(#wgold)" opacity="0.65"/>
+        <!-- Centre tower (tallest) -->
+        <rect x="205" y="18" width="170" height="232" rx="1" fill="url(#wbld)" stroke="rgba(212,175,55,0.35)" stroke-width="0.7"/>
+        <rect x="206" y="19" width="168" height="230" rx="1" fill="url(#wglass)" opacity="0.8"/>
+        <rect x="213" y="30" width="18" height="13" rx="1" fill="rgba(212,175,55,0.32)"/>
+        <rect x="237" y="30" width="18" height="13" rx="1" fill="rgba(180,200,240,0.22)"/>
+        <rect x="261" y="30" width="18" height="13" rx="1" fill="rgba(212,175,55,0.28)"/>
+        <rect x="285" y="30" width="18" height="13" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="309" y="30" width="18" height="13" rx="1" fill="rgba(212,175,55,0.35)"/>
+        <rect x="333" y="30" width="18" height="13" rx="1" fill="rgba(180,200,240,0.22)"/>
+        <rect x="213" y="50" width="18" height="13" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="237" y="50" width="18" height="13" rx="1" fill="rgba(212,175,55,0.38)"/>
+        <rect x="261" y="50" width="18" height="13" rx="1" fill="rgba(180,200,240,0.25)"/>
+        <rect x="285" y="50" width="18" height="13" rx="1" fill="rgba(212,175,55,0.3)"/>
+        <rect x="309" y="50" width="18" height="13" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="333" y="50" width="18" height="13" rx="1" fill="rgba(212,175,55,0.25)"/>
+        <rect x="213" y="70" width="18" height="13" rx="1" fill="rgba(212,175,55,0.28)"/>
+        <rect x="237" y="70" width="18" height="13" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="261" y="70" width="18" height="13" rx="1" fill="rgba(212,175,55,0.35)"/>
+        <rect x="285" y="70" width="18" height="13" rx="1" fill="rgba(180,200,240,0.22)"/>
+        <rect x="309" y="70" width="18" height="13" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="333" y="70" width="18" height="13" rx="1" fill="rgba(212,175,55,0.3)"/>
+        <rect x="213" y="90" width="18" height="13" rx="1" fill="rgba(180,200,240,0.25)"/>
+        <rect x="237" y="90" width="18" height="13" rx="1" fill="rgba(212,175,55,0.3)"/>
+        <rect x="261" y="90" width="18" height="13" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="285" y="90" width="18" height="13" rx="1" fill="rgba(212,175,55,0.28)"/>
+        <rect x="309" y="90" width="18" height="13" rx="1" fill="rgba(212,175,55,0.35)"/>
+        <rect x="333" y="90" width="18" height="13" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="213" y="110" width="18" height="13" rx="1" fill="rgba(212,175,55,0.22)"/>
+        <rect x="237" y="110" width="18" height="13" rx="1" fill="rgba(180,200,240,0.22)"/>
+        <rect x="261" y="110" width="18" height="13" rx="1" fill="rgba(212,175,55,0.32)"/>
+        <rect x="285" y="110" width="18" height="13" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="309" y="110" width="18" height="13" rx="1" fill="rgba(212,175,55,0.28)"/>
+        <rect x="333" y="110" width="18" height="13" rx="1" fill="rgba(180,200,240,0.25)"/>
+        <rect x="213" y="130" width="18" height="13" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="237" y="130" width="18" height="13" rx="1" fill="rgba(212,175,55,0.35)"/>
+        <rect x="261" y="130" width="18" height="13" rx="1" fill="rgba(180,200,240,0.22)"/>
+        <rect x="285" y="130" width="18" height="13" rx="1" fill="rgba(212,175,55,0.25)"/>
+        <rect x="309" y="130" width="18" height="13" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="333" y="130" width="18" height="13" rx="1" fill="rgba(212,175,55,0.3)"/>
+        <!-- Penthouse band -->
+        <rect x="205" y="170" width="170" height="76" rx="1" fill="rgba(212,175,55,0.04)" stroke="rgba(212,175,55,0.2)" stroke-width="0.5"/>
+        <rect x="220" y="180" width="140" height="8" rx="1" fill="rgba(212,175,55,0.1)"/>
+        <rect x="220" y="196" width="140" height="8" rx="1" fill="rgba(212,175,55,0.06)"/>
+        <!-- Crown -->
+        <rect x="205" y="11" width="170" height="9" rx="1" fill="url(#wgold)" opacity="0.9"/>
+        <rect x="286" y="1" width="8" height="12" rx="1" fill="#d4af37" opacity="0.8"/>
+        <circle cx="290" cy="1" r="4" fill="#f0d060" opacity="0.9"/>
+        <!-- Right tower -->
+        <rect x="415" y="95" width="110" height="155" rx="1" fill="url(#wbld)" stroke="rgba(212,175,55,0.2)" stroke-width="0.5"/>
+        <rect x="416" y="96" width="108" height="153" rx="1" fill="url(#wglass)" opacity="0.5"/>
+        <rect x="422" y="106" width="14" height="10" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="441" y="106" width="14" height="10" rx="1" fill="rgba(212,175,55,0.28)"/>
+        <rect x="460" y="106" width="14" height="10" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="479" y="106" width="14" height="10" rx="1" fill="rgba(212,175,55,0.22)"/>
+        <rect x="498" y="106" width="14" height="10" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="422" y="122" width="14" height="10" rx="1" fill="rgba(212,175,55,0.25)"/>
+        <rect x="441" y="122" width="14" height="10" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="460" y="122" width="14" height="10" rx="1" fill="rgba(212,175,55,0.3)"/>
+        <rect x="479" y="122" width="14" height="10" rx="1" fill="rgba(180,200,240,0.22)"/>
+        <rect x="498" y="122" width="14" height="10" rx="1" fill="rgba(212,175,55,0.18)"/>
+        <rect x="422" y="138" width="14" height="10" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="441" y="138" width="14" height="10" rx="1" fill="rgba(212,175,55,0.22)"/>
+        <rect x="460" y="138" width="14" height="10" rx="1" fill="rgba(180,200,240,0.25)"/>
+        <rect x="479" y="138" width="14" height="10" rx="1" fill="rgba(212,175,55,0.28)"/>
+        <rect x="498" y="138" width="14" height="10" rx="1" fill="rgba(180,200,240,0.2)"/>
+        <rect x="422" y="154" width="14" height="10" rx="1" fill="rgba(212,175,55,0.3)"/>
+        <rect x="441" y="154" width="14" height="10" rx="1" fill="rgba(180,200,240,0.18)"/>
+        <rect x="460" y="154" width="14" height="10" rx="1" fill="rgba(212,175,55,0.2)"/>
+        <rect x="479" y="154" width="14" height="10" rx="1" fill="rgba(180,200,240,0.22)"/>
+        <rect x="498" y="154" width="14" height="10" rx="1" fill="rgba(212,175,55,0.25)"/>
+        <rect x="415" y="88" width="110" height="9" rx="1" fill="url(#wgold)" opacity="0.55"/>
+        <!-- Podium -->
+        <rect x="55" y="248" width="470" height="6" rx="1" fill="rgba(212,175,55,0.1)"/>
+        <rect x="160" y="240" width="260" height="10" rx="1" fill="rgba(212,175,55,0.07)"/>
+      </svg>
+    </div>
+
+    <div class="stats-bar">
+      <div class="stat"><div class="stat-n">₹5Cr+</div><div class="stat-l">Starting Price</div></div>
+      <div class="stat"><div class="stat-n">#1</div><div class="stat-l">Westin India</div></div>
+      <div class="stat"><div class="stat-n">500+</div><div class="stat-l">Residences</div></div>
+      <div class="stat"><div class="stat-n">42</div><div class="stat-l">Floors</div></div>
+    </div>
+  </section>
+
+  <!-- USP RIBBON -->
+  <div class="usp-ribbon">
+    <div class="usp-item"><div class="usp-dot"></div><span class="usp-text">India's First &amp; Largest Westin Branded Residences</span></div>
+    <div class="usp-item"><div class="usp-dot"></div><span class="usp-text">RERA Registered</span></div>
+    <div class="usp-item"><div class="usp-dot"></div><span class="usp-text">Smart Home Technology</span></div>
+    <div class="usp-item"><div class="usp-dot"></div><span class="usp-text">24/7 Gated Community</span></div>
+    <div class="usp-item"><div class="usp-dot"></div><span class="usp-text">Rooftop Amenities</span></div>
+    <div class="usp-item"><div class="usp-dot"></div><span class="usp-text">Managed by Marriott International</span></div>
+    <div class="usp-item"><div class="usp-dot"></div><span class="usp-text">Gurugram, Haryana</span></div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container reveal">
+      <div class="sec-eyebrow">About the Project</div>
+      <div class="sec-title">A New Definition<br>of Luxury Living</div>
+      <div class="sec-sub">Managed by Westin Hotels &amp; Resorts · Marriott International</div>
+      <div class="feat-grid">
+        <div class="feat-card">
+          <div class="feat-icon">🏨</div>
+          <div class="feat-title">Westin Managed</div>
+          <div class="feat-desc">Professionally managed by Marriott International's Westin brand — hotel-grade services delivered at your doorstep every day</div>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon">🏠</div>
+          <div class="feat-title">Smart Home Tech</div>
+          <div class="feat-desc">Fully integrated smart lighting, climate control, security &amp; entertainment — all managed from your smartphone</div>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon">🛡</div>
+          <div class="feat-title">Gated Community</div>
+          <div class="feat-desc">Biometric access, 24/7 CCTV surveillance, boom barriers &amp; professionally trained security personnel around the clock</div>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon">🌿</div>
+          <div class="feat-title">Wellness Living</div>
+          <div class="feat-desc">Westin's signature Well-Being® philosophy embedded into every amenity, space, and design detail of the residence</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- FLOOR PLANS -->
+  <section id="plans">
+    <div class="container reveal">
+      <div class="sec-eyebrow">Floor Plans</div>
+      <div class="sec-title">Choose Your Residence</div>
+      <div class="sec-sub">Premium 3 &amp; 4 BHK configurations with panoramic city views</div>
+      <div class="plan-tabs">
+        <button class="ptab active" onclick="switchPlan(this,'3bhk')">3 BHK</button>
+        <button class="ptab" onclick="switchPlan(this,'4bhk')">4 BHK</button>
+      </div>
+      <div class="plan-box">
+        <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+          <rect x="10" y="10" width="185" height="130" rx="2" fill="rgba(212,175,55,0.06)" stroke="rgba(212,175,55,0.35)" stroke-width="0.7"/>
+          <text x="102" y="68" text-anchor="middle" font-size="11" fill="rgba(212,175,55,0.9)" font-family="Jost,sans-serif" font-weight="500">Master Bedroom</text>
+          <text x="102" y="84" text-anchor="middle" font-size="9" fill="rgba(221,213,196,0.35)" font-family="Jost,sans-serif">16 × 14 ft · En-suite</text>
+          <rect x="205" y="10" width="185" height="130" rx="2" fill="rgba(80,110,180,0.06)" stroke="rgba(80,110,180,0.25)" stroke-width="0.7"/>
+          <text x="297" y="68" text-anchor="middle" font-size="11" fill="rgba(130,155,230,0.85)" font-family="Jost,sans-serif" font-weight="500">Bedroom 2</text>
+          <text x="297" y="84" text-anchor="middle" font-size="9" fill="rgba(221,213,196,0.35)" font-family="Jost,sans-serif">13 × 11 ft</text>
+          <rect x="400" y="10" width="190" height="130" rx="2" fill="rgba(50,130,90,0.05)" stroke="rgba(50,130,90,0.2)" stroke-width="0.7"/>
+          <text x="495" y="68" text-anchor="middle" font-size="11" fill="rgba(80,180,130,0.85)" font-family="Jost,sans-serif" font-weight="500">Bedroom 3</text>
+          <text x="495" y="84" text-anchor="middle" font-size="9" fill="rgba(221,213,196,0.35)" font-family="Jost,sans-serif">12 × 10 ft</text>
+          <rect x="10" y="150" width="580" height="40" rx="2" fill="rgba(100,80,180,0.05)" stroke="rgba(100,80,180,0.18)" stroke-width="0.7"/>
+          <text x="300" y="175" text-anchor="middle" font-size="10" fill="rgba(160,140,220,0.8)" font-family="Jost,sans-serif">Living · Dining · Kitchen — 32 × 18 ft</text>
+        </svg>
+        <div class="plan-meta" id="wPlanMeta">
+          <div class="pm"><div class="pm-l">Super Area</div><div class="pm-v">2,100 sq ft</div></div>
+          <div class="pm"><div class="pm-l">Starting Price</div><div class="pm-v">₹5.2 Cr</div></div>
+          <div class="pm"><div class="pm-l">Floor Range</div><div class="pm-v">10th – 30th</div></div>
+          <div class="pm"><div class="pm-l">Possession</div><div class="pm-v">Dec 2026</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- AMENITIES -->
+  <section id="amenities">
+    <div class="container reveal">
+      <div class="sec-eyebrow">Amenities</div>
+      <div class="sec-title">Westin Well-Being®<br>At Every Floor</div>
+      <div class="sec-sub">60+ curated amenities inspired by Westin's global hospitality standards</div>
+      <div class="amen-grid">
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Rooftop Infinity Pool</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Westin Heavenly® Spa</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">SuperFoodsRx™ Restaurant</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Move Well Fitness Studio</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Concierge &amp; Valet Service</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Private Screening Room</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Business Lounge</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">EV Charging Bays</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Kids' Adventure Zone</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Yoga &amp; Meditation Deck</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Banquet &amp; Event Hall</span></div>
+        <div class="amen-item"><div class="amen-line"></div><span class="amen-name">Landscaped Podium Garden</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- LOCATION -->
+  <section id="location">
+    <div class="container reveal">
+      <div class="sec-eyebrow">Location</div>
+      <div class="sec-title">Prime Address,<br>Gurugram</div>
+      <div class="sec-sub">Seamlessly connected to Delhi, IGI Airport &amp; key business hubs of NCR</div>
+      <div class="loc-grid">
+        <div class="loc-card"><div class="loc-label">IGI Airport</div><div class="loc-val">~25 mins</div></div>
+        <div class="loc-card"><div class="loc-label">Cyber City DLF</div><div class="loc-val">~10 mins</div></div>
+        <div class="loc-card"><div class="loc-label">NH-48 / NH-8</div><div class="loc-val">Direct Access</div></div>
+        <div class="loc-card"><div class="loc-label">Golf Course Road</div><div class="loc-val">~8 mins</div></div>
+        <div class="loc-card"><div class="loc-label">AIIMS Delhi</div><div class="loc-val">~30 mins</div></div>
+        <div class="loc-card"><div class="loc-label">Top Schools &amp; Malls</div><div class="loc-val">5 min radius</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ENQUIRY -->
+  <section class="enq-section" id="enquiry">
+    <div class="container reveal">
+      <div class="sec-eyebrow">Get In Touch</div>
+      <div class="sec-title">Reserve Your<br>Westin Residence</div>
+      <div class="sec-sub">Limited inventory · Our advisors respond within 30 minutes</div>
+      <div class="form-grid">
+        <div class="ff"><label>Full Name</label><input type="text" placeholder="Your Full Name"/></div>
+        <div class="ff"><label>Mobile Number</label><input type="tel" placeholder="+91 XXXXX XXXXX"/></div>
+        <div class="ff"><label>Email Address</label><input type="email" placeholder="you@email.com"/></div>
+        <div class="ff"><label>Configuration</label>
+          <select>
+            <option value="">Select Configuration</option>
+            <option>3 BHK — From ₹5.2 Cr</option>
+            <option>4 BHK — From ₹7.5 Cr</option>
+          </select>
+        </div>
+        <div class="ff full"><label>Message (Optional)</label><textarea placeholder="Any specific requirement or preferred time to visit?"></textarea></div>
+      </div>
+      <button class="sub-btn">Request Exclusive Callback</button>
+      <p class="disclaimer">By submitting this form, you agree to be contacted by our sales advisory team. This is not a booking confirmation. RERA registered project — GGN-XXXX-2025. Price subject to change without prior notice.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">WESTIN RESIDENCES · GURUGRAM</div>
+    <div class="footer-rera">
+      RERA Reg. No: HRERA-PKL-GGN-2025-XXXX &nbsp;·&nbsp; Managed by Marriott International<br/>
+      © 2025 Westin Residences Gurugram. All Rights Reserved. &nbsp;·&nbsp; Designed with ♥ for ICONS Company
+    </div>
+  </footer>
+
+  <script>
+    // Floor plan switcher
+    const plans = {
+      '3bhk': { area:'2,100 sq ft', price:'₹5.2 Cr', floor:'10th – 30th', possession:'Dec 2026' },
+      '4bhk': { area:'3,400 sq ft', price:'₹7.5 Cr', floor:'31st – 41st', possession:'Mar 2027' }
+    };
+    function switchPlan(el, key) {
+      document.querySelectorAll('.ptab').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+      const p = plans[key];
+      document.getElementById('wPlanMeta').innerHTML = `
+        <div class="pm"><div class="pm-l">Super Area</div><div class="pm-v">${p.area}</div></div>
+        <div class="pm"><div class="pm-l">Starting Price</div><div class="pm-v">${p.price}</div></div>
+        <div class="pm"><div class="pm-l">Floor Range</div><div class="pm-v">${p.floor}</div></div>
+        <div class="pm"><div class="pm-l">Possession</div><div class="pm-v">${p.possession}</div></div>
+      `;
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Form submit
+    document.querySelector('.sub-btn').addEventListener('click', () => {
+      const name = document.querySelector('input[type="text"]').value.trim();
+      const phone = document.querySelector('input[type="tel"]').value.trim();
+      if (!name || !phone) { alert('Please fill in your Name and Mobile Number.'); return; }
+      alert('Thank you, ' + name + '! Our advisor will call you within 30 minutes.');
+    });
+  </script>
+</body>
+</html>
